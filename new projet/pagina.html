@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Florería El Jardín</title>
+<link rel="stylesheet" href="diseño.css">
+    
+</head>
+
+<body>
+
+    <header>
+        <h1>🌷 Florería DON CHEMA 🌷</h1>
+        <p>Ah tu novia le van a encantar </p>
+    </header>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#flores">Productos</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <section class="inicio" id="inicio">
+        <h2>Bienvenidos a nuestra florería</h2>
+        <p>Encuentra los mejores arreglos florales
+        para cualquier ocasión.</p>
+    </section>
+
+    <section class="productos" id="flores">
+
+        <div class="flor">
+            <img src="flores/rosas.webp"
+            alt="Ramo de rosas">
+            <h3>Ramo rosas</h3>
+            <p>Precio: $250</p>
+            <button onclick="comprar('rosas ramo')">
+                Comprar
+            </button>
+        </div>
+
+        <div class="flor">
+            <img src="flores/tuli ramo.webp"
+            alt="Ramo de rosas">
+            <h3>Ramo tulipanes</h3>
+            <p>Precio: $225</p>
+            <button onclick="comprar('ramo de tulipanes')">
+                Comprar
+            </button>
+        </div>
+
+        <div class="flor">
+            <img src="flores/d.webp"
+            alt="Ramo de rosas">
+            <h3>Ramo de rosas rojas</h3>
+            <p>Precio: $275</p>
+            <button onclick="comprar('ramo de flores')">
+                Comprar
+            </button>
+        </div>
+
+        <div class="flor">
+            <img src="flores/f.webp"
+            alt="Ramo de rosas">
+            <h3>Ramo combinado</h3>
+            <p>Precio: $315</p>
+            <button onclick="comprar('combinadas ramo')">
+                Comprar
+            </button>
+        </div>
+
+        <div class="flor">
+            <img src="flores/ramo 2.webp"
+            alt="Flores variadas">
+            <h3>Ramo de flores</h3>
+            <p>Precio: $200</p>
+            <button onclick="comprar('Ramo de flores')">
+                Comprar
+            </button>
+        </div>
+
+        <div class="flor">
+            <img src="flores/rm.webp"
+            alt="Girasoles">
+            <h3>rosas x2</h3>
+            <p>Precio: $250</p>
+            <button onclick="comprar('rosas')">
+                Comprar
+            </button>
+
+        </div>
+                <div class="flor">
+            <img src="flores/gira.webp"
+            alt="Girasoles">
+            <h3>Girasoles</h3>
+            <p>Precio: $300</p>
+            <button onclick="comprar('')">
+                Comprar
+            </button>
+        </div>
+
+        
+
+    </section>
+
+    <section class="inicio" id="contacto">
+        <h2>Contáctanos</h2>
+        <p>Teléfono: 287 113 8134</p>
+        <p>Dirección: En el centro de tuxtepec</p>
+        <p>¡Gracias por visitar nuestra florería!</p>
+    </section>
+
+    <footer>
+        <p>© Florería DON CHEMA</p>
+    </footer>
+
+    <script>
+        function comprar(flor) {
+            alert("¡Gracias por tu compra de " + flor + "!");
+        }
+    </script>
+
+</body>
+</html>

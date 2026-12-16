@@ -1,0 +1,85 @@
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff0f5;
+            color: #444;
+        }
+
+        header {
+            background-color: palevioletred;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #f5b6c9;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #7a3048;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        .inicio {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .inicio h2 {
+            color: #c94f79;
+            font-size: 32px;
+        }
+
+        .productos {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 30px;
+        }
+
+        .flor {
+            background: white;
+            width: 250px;
+            padding: 20px;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: 0 3px 10px #ddd;
+        }
+
+        .flor img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .flor h3 {
+            color: #c94f79;
+        }
+
+        button {
+            background-color: #e88ca8;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #c94f79;
+        }
+
+        footer {
+            background-color: #e88ca8;
+            color: white;
+            text-align: center;
+            padding: 20px;
+             }
